@@ -14,6 +14,19 @@ ringed planet over retro horizon stripes, a calm headset-wearing operator
 robot inside an orbit ring, and a bold NIGHT SHIFT banner with
 AI OPERATOR lettering. Drawn entirely in code, standard library only.
 
+## How it works
+
+`main.py` is a self-contained procedural illustration: a supersampling
+rasteriser (2× canvas, box-downsampled) with rotated ellipses, scanline
+polygons, Catmull-Rom curves, deterministic seeded stars and a 5×7 bitmap
+font for the patch lettering, plus a minimal PNG writer. Patch details are
+all geometric: 72 tangent stitch dashes around the orange ring, horizon
+stripes clipped row-by-row to the inner circle, a crescent moon cut by an
+overlapping navy disc, the ringed planet redrawn over its own ring, and an
+orbit ring with a small satellite sweeping round the operator. No external
+APIs, keys or assets; output is deterministic and gate-validated
+(1024×1024 PNG, 38,385 bytes, under the 1 MiB limit).
+
 ## Run it
 
 ```sh
